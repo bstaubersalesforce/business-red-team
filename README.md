@@ -21,8 +21,6 @@ A dark-themed HTML report with:
 | 7 | Attack Surface Report | Synthesis — top 3 vulnerabilities, blind spot, confidence score, stopping rule |
 | 8 | Salesforce Platform Moat | Specific Salesforce SKUs mapped to each vulnerability (Salesforce AEs/partners) |
 
-Sample output: [`examples/IQVIA-IVP-sample-2026-05-27.html`](examples/IQVIA-IVP-sample-2026-05-27.html)
-
 ---
 
 ## Install
